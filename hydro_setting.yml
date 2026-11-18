@@ -1,0 +1,18 @@
+minio:
+  server_url: ''
+  client_endpoint: ''
+  access_key: ''
+  secret: ''
+
+local_data_path:
+  root: ''
+  datasets-origin: 'data/camels'
+  datasets-interim: ''
+  basins-origin: ''
+  basins-interim: ''
+postgres:
+  server_url: ''
+  port: 0
+  username: ''
+  password: ''
+  database: ''
