@@ -19,3 +19,15 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+=======================================================================
+NOTE ON THIRD-PARTY CODE
+=======================================================================
+This MIT License applies to the original code developed by YuXiang20261111 
+(e.g., the dXAJ-HSVP model scripts). 
+
+However, this repository contains portions of code (such as modules in 
+hydrodatasource, hydromodel, and torchhydro) that are derived from 
+Wenyu Ouyang's work. Those specific portions are licensed under the 
+BSD 3-Clause License. Please refer to the LICENSE-BSD file for the 
+original copyright notice and license terms.
